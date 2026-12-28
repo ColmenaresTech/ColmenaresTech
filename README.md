@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hola, soy José Colmenares — ColmenaresTech 👋
 
-<!--
-**ColmenaresTech/ColmenaresTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudiante de **Ingeniería en Informática** enfocado en el desarrollo de software a medida, arquitectura web y soluciones escalables para negocios.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Proyectos Destacados
+
+* **SINMA Workspace** *(Proyecto privado en producción)*  
+  Sistema integral de gestión operativa, reportes técnicos, portal de clientes, encuestas de satisfacción y automatización de notificaciones.
+* **SERVICIOS MUNDO** *(Producto propio escalable)*  
+  Plataforma web para la administración de inventario digital, control de suscripciones, facturación multimoneda y seguimiento automatizado de clientes.
+
+---
+
+### 🛠️ Stack Tecnológico
+
+* **Backend:** Python · Flask · SQL
+* **Frontend:** HTML5 · CSS3 · JavaScript · Bootstrap
+* **Bases de Datos:** MariaDB · MySQL
+* **Despliegue y Herramientas:** Git · GitHub · cPanel / Passenger · VS Code
+
+---
+
+### 📫 Contacto
+
+* 💼 **LinkedIn:** *(agrega tu enlace cuando lo actualices)*
+* 📧 **Correo:** *(tu correo profesional)*
